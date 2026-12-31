@@ -1,0 +1,20 @@
+# Dataset: carregar diretamente pela URL, não versionar arquivos grandes
+creditcard.csv
+*.csv
+
+# Ambientes Python
+.venv/
+venv/
+env/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# VS Code local
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
